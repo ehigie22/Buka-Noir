@@ -1,0 +1,11 @@
+wp-config.php 
+wp-content/uploads/ 
+node_modules/ 
+wp-admin/
+wp-includes/
+wp-*.php
+xmlrpc.php
+wp-content/cache/
+wp-content/upgrade/
+.htaccess
+wp-content/plugins/
